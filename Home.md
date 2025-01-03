@@ -1,1 +1,1 @@
-Welcome to the js-boilerplate-svelte wiki!
+1. [Version 2 migration](https://github.com/lipemat/js-boilerplate-svelte/wiki/Version-2-Migration)
