@@ -1,5 +1,5 @@
-# Version 4
-Version 4 is using ESLint version 9 so all ESLint configurations must be updated to the eslint.config.js structure. The migration guide [may be found here](https://eslint.org/docs/latest/use/configure/migration-guide).
+# Version 2
+Version 2 is using ESLint version 9 so all ESLint configurations must be updated to the eslint.config.js structure. The migration guide [may be found here](https://eslint.org/docs/latest/use/configure/migration-guide).
 
 ## Specific To @lipemat Packages
 1. Must use version 4+ of `@lipemat/eslint-config`.
