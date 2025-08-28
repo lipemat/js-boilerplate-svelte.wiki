@@ -20,6 +20,7 @@ ESLint is fully functional and will likely find a bunch of issues not previously
 ### PHPStorm Changes
 1. Language Server package and TypeScript plugin must be disabled in Svelte settings. 
     1. They do not work in Svelte 5
+2. The `svelte` package must be installed in the local project for PHPStorm inspections to work.
 2. Import types from the boilerplate in the new svelte-index (optional)
 ```ts
 // Include type enhancements from the boilerplate.
