@@ -16,3 +16,12 @@ Version 3 is a major change from Webpack to Vite for compiling .svelte. A necess
 
 ### ESLint Changes
 ESLint is fully functional and will likely find a bunch of issues not previously detected. To continue linting, you will need to fix them.
+
+### PHPStorm Changes
+1. Language Server package and TypeScript plugin must be disabled in Svelte settings. 
+    1. They do not work in Svelte 5
+2. Import types from the boilerplate in the new svelte-index (optional)
+```ts
+// Include type enhancements from the boilerplate.
+import '@lipemat/js-boilerplate-svelte/types';
+````
