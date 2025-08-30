@@ -24,5 +24,5 @@ ESLint is fully functional and will likely find a bunch of issues not previously
 2. Import types from the boilerplate in the new svelte-index (optional)
 ```ts
 // Include type enhancements from the boilerplate.
-import '@lipemat/js-boilerplate-svelte/types';
+import '@lipemat/js-boilerplate-svelte';
 ````
